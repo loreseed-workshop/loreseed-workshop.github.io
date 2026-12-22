@@ -41,9 +41,9 @@ def load(catalog):
 
 
 def stores(t):
-    links = [(t["itch"], "itch.io"), (t["trader"], "RPG Trader")]
+    links = [(t["itch"], "Free on itch.io"), (t["trader"], "RPG Trader")]
     return '<div class="stores">' + "".join(
-        f'<a href="{e(u)}" aria-label="{e(t["title"])} on {n}">{n}</a>' for u, n in links if u) + "</div>"
+        f'<a href="{e(u)}" aria-label="{e(t["title"])}: {n}">{n}</a>' for u, n in links if u) + "</div>"
 
 
 def cover(t, color, lazy=True):
@@ -92,9 +92,9 @@ def main():
                  "LATEST_TITLE": e(latest["title"]), "LATEST_TEXT": e(latest["text"]),
                  "LATEST_DATE": f"{int(d)} {MONTHS[int(m) - 1]} {y}", "LATEST_STORES": stores(latest)}.items():
         home = home.replace(f"%{k}%", v)
-    desc = ("Experimental tabletop RPGs, narrative tools and worldbuilding curiosities by Roberto Bisceglie. "
+    desc = ("Free experimental tabletop RPGs, narrative tools and worldbuilding curiosities by Roberto Bisceglie. "
             "Games to play alone or with friends.")
-    page("index.html", "Loreseed Workshop: small tabletop roleplaying games", desc, home)
+    page("index.html", "Loreseed Workshop: free tabletop roleplaying games", desc, home)
     page("privacy.html", "Privacy | Loreseed Workshop", "How the Loreseed Workshop site handles personal data.",
          (HERE / "privacy.html").read_text("utf-8"))
     page("404.html", "Page not found | Loreseed Workshop", "Page not found.",
