@@ -1,0 +1,53 @@
+# Testi editoriali del sito: solo ciò che il catalogo non contiene.
+# Titolo, stato, store e date vengono da loreseed-workshop/catalog.
+# text: descrizione breve della pagina itch.io pubblica, o sintesi di quella pagina.
+# mode: solo | duet | group (solo se dichiarato sulla pagina; altrimenti vuoto)
+exclude:
+  loner-1st-edition: linea Zotiquest Games
+shelves:
+  - {id: space, name: Space and tomorrow, color: "#2b4a9b"}
+  - {id: action, name: Action and espionage, color: "#d8432b"}
+  - {id: mystery, name: Mystery and horror, color: "#5b2a6e"}
+  - {id: blades, name: Blades and old worlds, color: "#9c5a12"}
+  - {id: quiet, name: "Memory, nature and ruin", color: "#27704a"}
+  - {id: tools, name: Tools and open rules, color: "#33424a"}
+titles:
+  second-unit: {shelf: action, mode: [group, solo], text: "A cinematic action RPG for a GM and 1 to 4 players, or solo."}
+  evermore: {shelf: mystery, mode: [duet, solo], text: "A Gothic tarot RPG of guilt, memory, and descent, inspired by Edgar Allan Poe."}
+  where-the-wolves-are: {shelf: quiet, mode: [solo], text: "A journaling game about watching a wild wolf pack, and about everything you will never see."}
+  sellswords: {shelf: blades, mode: [], text: "A High Fantasy hack of 24XX."}
+  afterimage: {shelf: quiet, mode: [solo, group], text: "A game of time, consequence, and what remains."}
+  24xx-world-patch: {shelf: tools, mode: [], text: "A two-page rules patch for 24XX games: a world that moves, opponents without stats, and solo play."}
+  breaking-point: {shelf: action, mode: [solo], text: "A solo strategic roleplaying game."}
+  cradle-and-ward-srd: {shelf: tools, mode: [], text: "A framework for community building games."}
+  shadow-protocol: {shelf: action, mode: [solo], text: "Tactical espionage action for one player."}
+  worldbuilder-s-fractal: {shelf: tools, mode: [], text: "A lean method for building story-ready worlds."}
+  legio-xxiv: {shelf: blades, mode: [], text: "A Roman legionary RPG."}
+  the-serpent-in-the-garden: {shelf: mystery, mode: [], text: "A Hints & Hijinx mystery. 1348, a remote English abbey."}
+  clear-lake-87: {shelf: mystery, mode: [], text: "A Hints & Hijinx mystery. Late August, a lakeside postcard left too long in the sun."}
+  steel-and-stars: {shelf: space, mode: [], text: "Decay and survival among crumbling empires and living voidships."}
+  sector-seven: {shelf: space, mode: [group, solo], text: "A Breathless corporate sci-fi RPG."}
+  24xx-skirmish: {shelf: space, mode: [solo], text: "Small squads. Fast firefights. Endless campaigns."}
+  74xx-space-cadets: {shelf: space, mode: [group, solo], text: "An academy game for a GM and 2 to 5 players, or solo: cadets, rivals and missions that turn real."}
+  keep-the-story-moving: {shelf: tools, mode: [], text: "A practical guide to play-by-post RPGs."}
+  the-quiet-burrow: {shelf: quiet, mode: [solo, group], text: "Small games for slow days, hidden lives, and quiet wonder."}
+  through-the-ashes: {shelf: quiet, mode: [], text: "A game of ruin, memory, and endurance."}
+  star-hauler: {shelf: space, mode: [solo, group], text: "An Elite-inspired space trading RPG."}
+  blood-wyrd-and-glory: {shelf: blades, mode: [], text: "A game of ancient perils and eldritch wonders."}
+  198x-midnight-misfits-2e: {shelf: mystery, mode: [], text: "1980s mystery adventures."}
+  frontier-beyond-sol: {shelf: space, mode: [], text: "A retrofuture hard sci-fi adventure game."}
+  2019-angel-city-blues: {shelf: mystery, mode: [], text: "A neo-noir RPG."}
+  202x-special-ops: {shelf: action, mode: [], text: "A tactical stealth action RPG."}
+  sol-beyond-earth: {shelf: space, mode: [], text: "A retrofuturistic universe where the space race never ceased."}
+  in-the-quiet-hours: {shelf: quiet, mode: [solo], text: "A solo game of wandering the night."}
+  the-backrooms-liminal-realms: {shelf: mystery, mode: [solo], text: "A solo survival game of endless thresholds."}
+  fray: {shelf: quiet, mode: [solo], text: "A solo RPG of diverging realities."}
+  woven-srd: {shelf: tools, mode: [solo, duet, group], text: "A modular, open-licensed SRD for solo, duet or GM-led play."}
+  we-were-here-once: {shelf: quiet, mode: [solo], text: "A solo RPG of fading civilizations."}
+  seeds-of-renewal: {shelf: quiet, mode: [solo], text: "A solarpunk journaling roleplaying game."}
+  attraverso-le-ceneri: {shelf: quiet, mode: [], lang: Italian, text: "Il mondo come lo conoscevi è caduto."}
+  wolfsoul: {shelf: quiet, mode: [], text: "A wolf's journey through the Ice Age lands."}
+  roadscape: {shelf: quiet, mode: [solo], lang: Italian, text: "GDR solitario on the road."}
+  diper: {shelf: tools, mode: [], text: "Dynamic Interactive Pool-based Engine Roleplaying."}
+  atum: {shelf: tools, mode: [], text: "A collaborative worldbuilding procedure for RPGs."}
+  so1um-enhanced: {shelf: tools, mode: [solo], text: "An enhanced version of so1um 0.6 by Matt Jackson."}

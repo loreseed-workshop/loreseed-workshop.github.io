@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://loreseed-workshop.github.io/sitemap.xml

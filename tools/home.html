@@ -1,0 +1,28 @@
+<div class="band dark top" style="padding-top:0"><div class="in hero"><div><h1>Small games that grow at your table</h1><p>Loreseed Workshop is a creative label for experimental tabletop RPGs, narrative tools and worldbuilding curiosities. Play alone or with friends.</p><a class="btn" href="#games">Browse %COUNT% titles</a></div>
+%HERO%</div></div>
+<section class="band" id="new"><div class="in new">%LATEST_COVER%<div><h2>%LATEST_TITLE%</h2><p>%LATEST_TEXT%</p><p class="meta">Latest release, %LATEST_DATE%</p>%LATEST_STORES%</div></div></section>
+<section class="band" id="games" style="background:var(--card)"><div class="in"><h2>The catalogue</h2><p style="margin-top:12px">Every released title, with links to the stores that carry it.</p>
+<div class="pick" id="pick" role="group" aria-label="Filter by way of playing" hidden><button data-k="" aria-pressed="true">All</button><button data-k="solo" aria-pressed="false">Solo</button><button data-k="duet" aria-pressed="false">Two players</button><button data-k="group" aria-pressed="false">Group</button></div>
+<p id="count" role="status"></p>
+%SHELVES%</div></section>
+<section class="band"><div class="in two"><div id="about"><h2>About the workshop</h2><p>Loreseed Workshop is the label of Roberto Bisceglie, who writes and designs its games. Each release is an open invitation to imagine, play and build new worlds together.</p></div>
+<div id="follow"><h2>Follow the work</h2><p>New releases appear first on itch.io.</p><div class="stores"><a href="https://zeruhur.itch.io">itch.io</a><a href="https://dice.camp/@zotiquest">Mastodon</a><a href="https://bsky.app/profile/zeruhur.bsky.social">Bluesky</a></div></div></div></section>
+<script>
+{
+  const pick = document.getElementById('pick'), count = document.getElementById('count');
+  pick.hidden = false;
+  pick.addEventListener('click', ev => {
+    const b = ev.target.closest('button');
+    if (!b) return;
+    const k = b.dataset.k;
+    let n = 0;
+    for (const x of pick.children) x.setAttribute('aria-pressed', x === b);
+    for (const g of document.querySelectorAll('.game')) {
+      g.hidden = k !== '' && !g.dataset.mode.split(' ').includes(k);
+      if (!g.hidden) n++;
+    }
+    for (const s of document.querySelectorAll('.shelf')) s.hidden = !s.querySelector('.game:not([hidden])');
+    count.textContent = k ? `${n} titles whose store page lists this way of playing` : '';
+  });
+}
+</script>
