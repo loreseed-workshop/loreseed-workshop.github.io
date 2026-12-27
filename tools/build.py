@@ -13,7 +13,7 @@ import yaml
 
 HERE = Path(__file__).parent
 ROOT = HERE.parent
-URL = "https://loreseed-workshop.github.io/"
+URL = "https://loreseed.zotiquestgames.com/"
 MODES = {"solo": "Solo", "duet": "Two players", "group": "Group"}
 MONTHS = "January February March April May June July August September October November December".split()
 
