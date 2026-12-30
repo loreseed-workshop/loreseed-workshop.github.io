@@ -16,7 +16,7 @@ titles:
   evermore: {shelf: mystery, mode: [duet, solo], text: "A Gothic tarot RPG of guilt, memory, and descent, inspired by Edgar Allan Poe."}
   where-the-wolves-are: {shelf: quiet, mode: [solo], text: "A journaling game about watching a wild wolf pack, and about everything you will never see."}
   sellswords: {shelf: blades, mode: [], text: "A High Fantasy hack of 24XX."}
-  afterimage: {shelf: quiet, mode: [solo, group], text: "A game of time, consequence, and what remains."}
+  afterimage: {shelf: quiet, mode: [solo, group], text: "A small town, a power to undo, and what it costs. No dice: the deck is the clock."}
   24xx-world-patch: {shelf: tools, mode: [], text: "A two-page rules patch for 24XX games: a world that moves, opponents without stats, and solo play."}
   breaking-point: {shelf: action, mode: [solo], text: "A solo strategic roleplaying game."}
   cradle-and-ward-srd: {shelf: tools, mode: [], text: "A framework for community building games."}
@@ -25,7 +25,7 @@ titles:
   legio-xxiv: {shelf: blades, mode: [], text: "A Roman legionary RPG."}
   the-serpent-in-the-garden: {shelf: mystery, mode: [], text: "A Hints & Hijinx mystery. 1348, a remote English abbey."}
   clear-lake-87: {shelf: mystery, mode: [], text: "A Hints & Hijinx mystery. Late August, a lakeside postcard left too long in the sun."}
-  steel-and-stars: {shelf: space, mode: [], text: "Decay and survival among crumbling empires and living voidships."}
+  steel-and-stars: {shelf: space, mode: [group], text: "A 24XX game about survivors who fly living tombs through the ruins of dead empires."}
   sector-seven: {shelf: space, mode: [group, solo], text: "A Breathless corporate sci-fi RPG."}
   24xx-skirmish: {shelf: space, mode: [solo], text: "Small squads. Fast firefights. Endless campaigns."}
   74xx-space-cadets: {shelf: space, mode: [group, solo], text: "An academy game for a GM and 2 to 5 players, or solo: cadets, rivals and missions that turn real."}
@@ -51,3 +51,12 @@ titles:
   diper: {shelf: tools, mode: [], text: "Dynamic Interactive Pool-based Engine Roleplaying."}
   atum: {shelf: tools, mode: [], text: "A collaborative worldbuilding procedure for RPGs."}
   so1um-enhanced: {shelf: tools, mode: [solo], text: "An enhanced version of so1um 0.6 by Matt Jackson."}
+# Progetti che vivono su un sito proprio, non sugli store. Immagine: assets/sites/<id>.jpg, 800x420.
+sites:
+  - {id: marethar, title: The Marethar, kind: Setting, url: "https://projectmarethar.github.io/", text: "Historical fantasy around an inland sea: eleven states, six free books, and a treaty older than the eclipse that dates it."}
+  - {id: duskara, title: Project Duskara, kind: Setting and fiction, url: "https://projectduskara.com/", text: "Science fiction on a planet where the sun never moves. Setting books, an atlas and fiction."}
+  - {id: the-five-galaxies, title: The Five Galaxies, kind: Setting and games, url: "https://zeruhur.icu/the_five_galaxies/", text: "Space opera across five galaxies and one crumbling network. Home of the 74XX games."}
+  - {id: terra-beyond, title: Terra Beyond, kind: Setting and games, url: "https://zeruhur.icu/terra_beyond/", text: "In 1957 a space race begins that never ends. Three hard sci-fi RPGs, with maps and a full timeline."}
+  - {id: open-strategy-games, title: Open Strategy Games, kind: Open rules, url: "https://openstrategygames.github.io/", text: "Speak for a faction, negotiate in private, make your case to the referee. A handbook, solo rules and a worked turn."}
+  - {id: bare-table, title: Bare Table, kind: Design drafts, url: "https://zeruhur.icu/bare_table/", text: "Five games for pieces you already own, with a manifesto and a guide for designers."}
+  - {id: flowhold, title: Flowhold, kind: Playtest draft, url: "https://zeruhur.icu/flowhold/", text: "An open card game engine for two players, to print and play at home."}
