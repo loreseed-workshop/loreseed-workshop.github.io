@@ -67,6 +67,11 @@ def card(t, color):
             + (f"<small>{e(meta)}</small>" if meta else "") + stores(t) + "</article>")
 
 
+def site_card(s):
+    return (f'<article class="site"><a href="{e(s["url"])}"><img src="assets/sites/{s["id"]}.jpg" width="800" height="420" '
+            f'alt="" loading="lazy"><h3>{e(s["title"])}</h3></a><p>{e(s["text"])}</p><small>{e(s["kind"])}</small></article>')
+
+
 def page(name, title, desc, body, robots=""):
     base = '<base href="/">' if name == "404.html" else ""
     html = (HERE / "page.html").read_text("utf-8")
@@ -88,6 +93,7 @@ def main():
         shelves += f'<section class="shelf"><h3>{e(s["name"])}</h3><div class="grid">{cards}</div></section>\n'
     home = (HERE / "home.html").read_text("utf-8")
     for k, v in {"HERO": (HERE / "hero.svg").read_text("utf-8"), "COUNT": str(len(titles)), "SHELVES": shelves,
+                 "SITES": "".join(site_card(s) for s in site["sites"]),
                  "LATEST_COVER": cover(latest, colors[latest["shelf"]], lazy=False),
                  "LATEST_TITLE": e(latest["title"]), "LATEST_TEXT": e(latest["text"]),
                  "LATEST_DATE": f"{int(d)} {MONTHS[int(m) - 1]} {y}", "LATEST_STORES": stores(latest)}.items():
