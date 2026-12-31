@@ -55,10 +55,10 @@ titles:
 sites:
   - {id: marethar, title: The Marethar, kind: Setting, url: "https://projectmarethar.github.io/", text: "Historical fantasy around an inland sea: eleven states, six free books, and a treaty older than the eclipse that dates it."}
   - {id: duskara, title: Project Duskara, kind: Setting and fiction, url: "https://projectduskara.com/", text: "Science fiction on a planet where the sun never moves. Setting books, an atlas and fiction."}
-  - {id: the-five-galaxies, title: The Five Galaxies, kind: Setting and games, url: "https://zeruhur.icu/the_five_galaxies/", text: "Space opera across five galaxies and one crumbling network. Home of the 74XX games."}
-  - {id: terra-beyond, title: Terra Beyond, kind: Setting and games, url: "https://zeruhur.icu/terra_beyond/", text: "In 1957 a space race begins that never ends. Three hard sci-fi RPGs, with maps and a full timeline."}
+  - {id: the-five-galaxies, title: The Five Galaxies, kind: Setting and games, url: "https://loreseed.zotiquestgames.com/the_five_galaxies/", text: "Space opera across five galaxies and one crumbling network. Home of the 74XX games."}
+  - {id: terra-beyond, title: Terra Beyond, kind: Setting and games, url: "https://loreseed.zotiquestgames.com/terra_beyond/", text: "In 1957 a space race begins that never ends. Three hard sci-fi RPGs, with maps and a full timeline."}
   - {id: open-strategy-games, title: Open Strategy Games, kind: Open rules, url: "https://openstrategygames.github.io/", text: "Speak for a faction, negotiate in private, make your case to the referee. A handbook, solo rules and a worked turn."}
-  - {id: bare-table, title: Bare Table, kind: Design drafts, url: "https://zeruhur.icu/bare_table/", text: "Five games for pieces you already own, with a manifesto and a guide for designers."}
+  - {id: bare-table, title: Bare Table, kind: Design drafts, url: "https://loreseed.zotiquestgames.com/bare_table/", text: "Five games for pieces you already own, with a manifesto and a guide for designers."}
   - {id: flowhold, title: Flowhold, kind: Playtest draft, url: "https://loreseed.zotiquestgames.com/flowhold/", text: "An open card game engine for two players, to print and play at home."}
-  - {id: decksharp, title: "DECK#", kind: Draft protocol, url: "https://zeruhur.icu/decksharp/", text: "Mark an ordinary deck of cards with two pens and use it as the base for new board games."}
+  - {id: decksharp, title: "DECK#", kind: Draft protocol, url: "https://loreseed.zotiquestgames.com/decksharp/", text: "Mark an ordinary deck of cards with two pens and use it as the base for new board games."}
   - {id: space-sector-generator, title: Space Sector Generator, kind: Worldbuilding tool, url: "https://zeruhur.neocities.org/tabletop/sep/", text: "Nine characters describe a star system. Build a whole sector with two dice and a pencil."}
