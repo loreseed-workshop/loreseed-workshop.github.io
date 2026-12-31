@@ -36,7 +36,7 @@ titles:
   blood-wyrd-and-glory: {shelf: blades, mode: [], text: "A game of ancient perils and eldritch wonders."}
   198x-midnight-misfits-2e: {shelf: mystery, mode: [], text: "1980s mystery adventures."}
   frontier-beyond-sol: {shelf: space, mode: [], text: "A retrofuture hard sci-fi adventure game."}
-  2019-angel-city-blues: {shelf: mystery, mode: [], text: "A neo-noir RPG."}
+  2019-angel-city-blues: {shelf: mystery, mode: [solo, group], text: "A neo-noir RPG of hired investigators and memories that may not be yours."}
   202x-special-ops: {shelf: action, mode: [], text: "A tactical stealth action RPG."}
   sol-beyond-earth: {shelf: space, mode: [], text: "A retrofuturistic universe where the space race never ceased."}
   in-the-quiet-hours: {shelf: quiet, mode: [solo], text: "A solo game of wandering the night."}
